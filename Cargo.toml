@@ -38,7 +38,7 @@ ccp_runtime = { package = "consensus-ccp-runtime", path = "crates/ccp-runtime", 
 derive_more = { version = "2", features = ["display"] }
 derive-new = "0.7"
 trait-set = "0.5"
-alux-ext = "0.2"
+alux-ext = "0.3"
 
 [workspace.lints.rust]
 missing_docs = "warn"
